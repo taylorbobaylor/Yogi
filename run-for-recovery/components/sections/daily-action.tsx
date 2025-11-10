@@ -3,6 +3,7 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { useState, useEffect } from 'react'
+import { Zap, RefreshCw } from 'lucide-react'
 
 const ACTIONS = [
   'Take a mindful walk outdoors',
@@ -40,16 +41,20 @@ export default function DailyAction() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Daily Action</CardTitle>
+        <CardTitle className="flex items-center gap-2">
+          <Zap className="h-5 w-5" />
+          Daily Action
+        </CardTitle>
       </CardHeader>
       <CardContent className="space-y-4">
         <p className="text-center text-sm">{action}</p>
-        <Button 
-          onClick={() => setAction(pickRandom())} 
-          className="w-full"
+        <Button
+          onClick={() => setAction(pickRandom())}
+          className="w-full flex items-center gap-2"
           style={buttonStyles}
           disabled={!mounted}
         >
+          <RefreshCw className="h-4 w-4" />
           Generate New Action
         </Button>
       </CardContent>

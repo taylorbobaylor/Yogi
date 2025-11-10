@@ -6,6 +6,7 @@ import { Textarea } from '@/components/ui/textarea'
 import { useEffect, useState } from 'react'
 import { getItem, setItem, STORAGE_KEYS } from '@/lib/storage'
 import { toast } from 'sonner'
+import { Heart, Save, Copy, Trash2 } from 'lucide-react'
 
 type Entry = { mood: string; text: string }
 
@@ -66,7 +67,10 @@ export default function GratitudeJournal() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Gratitude List</CardTitle>
+        <CardTitle className="flex items-center gap-2">
+          <Heart className="h-5 w-5" />
+          Gratitude List
+        </CardTitle>
       </CardHeader>
       <CardContent className="space-y-4">
         {/* Mood Pills */}
@@ -94,11 +98,16 @@ export default function GratitudeJournal() {
 
         {/* Actions */}
         <div className="flex flex-wrap gap-2">
-          <Button onClick={saveEntry}>Save Entry</Button>
-          <Button variant="secondary" onClick={copyLastEntry}>
+          <Button onClick={saveEntry} className="flex items-center gap-2">
+            <Save className="h-4 w-4" />
+            Save Entry
+          </Button>
+          <Button variant="secondary" onClick={copyLastEntry} className="flex items-center gap-2">
+            <Copy className="h-4 w-4" />
             Copy Last Entry
           </Button>
-          <Button variant="destructive" onClick={clearAllEntries}>
+          <Button variant="destructive" onClick={clearAllEntries} className="flex items-center gap-2">
+            <Trash2 className="h-4 w-4" />
             Clear All
           </Button>
         </div>

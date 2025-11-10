@@ -7,6 +7,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { getItem, setItem, STORAGE_KEYS } from '@/lib/storage'
 import { sobrietyDateSchema } from '@/lib/validation'
 import { toast } from 'sonner'
+import { Clock, Copy } from 'lucide-react'
 
 export default function SobrietyTimer() {
   const [date, setDate] = useState<string>('')
@@ -67,7 +68,10 @@ export default function SobrietyTimer() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Sobriety Timer</CardTitle>
+        <CardTitle className="flex items-center gap-2">
+          <Clock className="h-5 w-5" />
+          Sobriety Timer
+        </CardTitle>
       </CardHeader>
       <CardContent className="space-y-4">
         <Input
@@ -91,7 +95,8 @@ export default function SobrietyTimer() {
           })}
         </div>
 
-        <Button onClick={copyToClipboard} className="w-full">
+        <Button onClick={copyToClipboard} className="w-full flex items-center gap-2">
+          <Copy className="h-4 w-4" />
           Copy Sobriety Date
         </Button>
       </CardContent>

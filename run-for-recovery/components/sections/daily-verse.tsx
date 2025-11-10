@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { useState } from 'react'
 import { toast } from 'sonner'
+import { Book, ChevronRight, Copy } from 'lucide-react'
 
 const VERSES = [
   'Philippians 4:13 - I can do all things through Christ.',
@@ -31,15 +32,20 @@ export default function DailyVerse() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Bible Verse</CardTitle>
+        <CardTitle className="flex items-center gap-2">
+          <Book className="h-5 w-5" />
+          Bible Verse
+        </CardTitle>
       </CardHeader>
       <CardContent className="space-y-4">
         <p className="text-center text-sm">{verse}</p>
         <div className="flex gap-2">
-          <Button onClick={() => setVerse(pickRandom())} className="flex-1">
+          <Button onClick={() => setVerse(pickRandom())} className="flex-1 flex items-center gap-2">
+            <ChevronRight className="h-4 w-4" />
             Next Verse
           </Button>
-          <Button variant="secondary" onClick={copyVerse} className="flex-1">
+          <Button variant="secondary" onClick={copyVerse} className="flex-1 flex items-center gap-2">
+            <Copy className="h-4 w-4" />
             Copy Verse
           </Button>
         </div>

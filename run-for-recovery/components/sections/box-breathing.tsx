@@ -2,6 +2,7 @@
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { useEffect, useRef, useState } from 'react'
+import { Wind } from 'lucide-react'
 
 const STEPS = [
   { label: 'Inhale', expand: true },
@@ -48,7 +49,10 @@ export default function BoxBreathing() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Box Breathing</CardTitle>
+        <CardTitle className="flex items-center gap-2">
+          <Wind className="h-5 w-5" />
+          Box Breathing
+        </CardTitle>
       </CardHeader>
       <CardContent className="flex justify-center py-12">
         <div
