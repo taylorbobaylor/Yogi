@@ -50,12 +50,23 @@ export default function BoxBreathing() {
       <CardHeader>
         <CardTitle>Box Breathing</CardTitle>
       </CardHeader>
-      <CardContent className="flex justify-center py-6">
+      <CardContent className="flex justify-center py-12">
         <div
           onClick={() => setActive((v) => !v)}
-          className={`flex h-32 w-32 cursor-pointer items-center justify-center rounded-full bg-gradient-to-br from-amber-200 to-orange-500 font-bold text-white shadow-lg transition-all duration-[4000ms] ease-in-out ${
-            expand ? 'scale-125 shadow-2xl' : 'scale-100'
-          }`}
+          className={`
+            flex h-28 w-28 cursor-pointer items-center justify-center
+            rounded-full font-bold text-white
+            bg-gradient-to-br from-violet-400/70 to-purple-600/80
+            backdrop-blur-sm
+            border-4
+            transition-all duration-[4000ms] ease-in-out
+            ring-4 ring-offset-4 ring-offset-background
+            ${
+              expand
+                ? 'scale-150 border-purple-400 shadow-[0_0_50px_rgba(167,139,250,0.7)] ring-purple-300/50'
+                : 'scale-90 border-purple-500/50 shadow-md ring-purple-500/15'
+            }
+          `}
         >
           {label}
         </div>

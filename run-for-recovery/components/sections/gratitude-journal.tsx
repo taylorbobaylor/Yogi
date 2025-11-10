@@ -76,7 +76,7 @@ export default function GratitudeJournal() {
               key={m}
               onClick={() => setMood((cur) => (cur === m ? '' : m))}
               className={`rounded-full px-3 py-1 text-xl transition ${
-                mood === m ? 'bg-orange-500 text-white' : 'bg-muted hover:bg-muted/80'
+                mood === m ? 'bg-primary text-primary-foreground' : 'bg-muted hover:bg-muted/80'
               }`}
             >
               {m}

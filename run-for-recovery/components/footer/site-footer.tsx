@@ -12,13 +12,13 @@ export function SiteFooter() {
           href="https://www.instagram.com/reverserunners"
           target="_blank"
           rel="noopener noreferrer"
-          className="font-semibold text-orange-500 hover:underline"
+          className="font-semibold text-primary hover:underline"
         >
           @reverserunners
         </Link>
       </p>
       <p className="mt-2 text-sm font-semibold">
-        Suicide & Support Hotline: <span className="text-orange-500">1-800-273-8255</span>
+        Suicide & Support Hotline: <span className="text-primary">1-800-273-8255</span>
       </p>
     </footer>
   )

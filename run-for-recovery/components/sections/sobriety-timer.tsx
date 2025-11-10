@@ -82,7 +82,7 @@ export default function SobrietyTimer() {
             const value = elapsed ? [elapsed.days, elapsed.hours, elapsed.minutes, elapsed.seconds][i] : 0
             return (
               <div key={label} className="rounded-lg bg-muted p-3 text-center">
-                <div className="text-2xl font-bold text-orange-500">
+                <div className="text-2xl font-bold text-primary">
                   {String(value).padStart(2, '0')}
                 </div>
                 <div className="text-xs text-muted-foreground">{label}</div>

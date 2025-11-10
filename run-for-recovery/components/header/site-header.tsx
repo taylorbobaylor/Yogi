@@ -8,9 +8,9 @@ export function SiteHeader() {
   const { theme, toggleTheme } = useTheme()
 
   return (
-    <header className="flex items-center justify-between border-b p-4">
+    <header className="flex items-center justify-between border-b p-4 md:p-6">
       <div>
-        <h1 className="text-3xl font-bold text-orange-500">
+        <h1 className="text-3xl font-bold text-primary md:text-4xl">
           Run for Recovery
         </h1>
         <p className="text-sm text-muted-foreground">

@@ -17,7 +17,7 @@ export default function Links() {
                 href="https://share.google/N2GBTcHyAsaMHwJQk"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-orange-500 hover:underline"
+                className="text-primary hover:underline"
               >
                 → Online Zoom Meetings
               </Link>
@@ -27,7 +27,7 @@ export default function Links() {
                 href="https://www.aa.org/pages/en_US/meeting-guide"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-orange-500 hover:underline"
+                className="text-primary hover:underline"
               >
                 → In-Person Meetings
               </Link>
@@ -37,7 +37,7 @@ export default function Links() {
                 href="https://share.google/JYTyAAInrrq5kVxbm"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-orange-500 hover:underline"
+                className="text-primary hover:underline"
               >
                 → Digital Big Book
               </Link>
